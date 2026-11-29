@@ -288,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0100-same-tree) |
+| [0226-invert-binary-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0543-diameter-of-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/Aadya4517/Leetcode-questions/tree/master/0841-keys-and-rooms) |
 | [3310-remove-methods-from-project](https://github.com/Aadya4517/Leetcode-questions/tree/master/3310-remove-methods-from-project) |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Aadya4517/Leetcode-questions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0127-word-ladder](https://github.com/Aadya4517/Leetcode-questions/tree/master/0127-word-ladder) |
+| [0226-invert-binary-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/Aadya4517/Leetcode-questions/tree/master/0841-keys-and-rooms) |
 | [3310-remove-methods-from-project](https://github.com/Aadya4517/Leetcode-questions/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
@@ -469,12 +471,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Aadya4517/Leetcode-questions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0226-invert-binary-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Aadya4517/Leetcode-questions/tree/master/0102-binary-tree-level-order-traversal) |
+| [0226-invert-binary-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Aadya4517/Leetcode-questions/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
 |  |
