@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Aadya4517/Leetcode-questions/tree/master/0042-trapping-rain-water) |
 | [0063-unique-paths-ii](https://github.com/Aadya4517/Leetcode-questions/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/Aadya4517/Leetcode-questions/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/Aadya4517/Leetcode-questions/tree/master/0078-subsets) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Aadya4517/Leetcode-questions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Aadya4517/Leetcode-questions/tree/master/0128-longest-consecutive-sequence) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Aadya4517/Leetcode-questions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -383,6 +384,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Aadya4517/Leetcode-questions/tree/master/0078-subsets) |
 | [0191-number-of-1-bits](https://github.com/Aadya4517/Leetcode-questions/tree/master/0191-number-of-1-bits) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Aadya4517/Leetcode-questions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2206-divide-array-into-equal-pairs](https://github.com/Aadya4517/Leetcode-questions/tree/master/2206-divide-array-into-equal-pairs) |
@@ -460,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Aadya4517/Leetcode-questions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/Aadya4517/Leetcode-questions/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/Aadya4517/Leetcode-questions/tree/master/0113-path-sum-ii) |
 ## Binary Indexed Tree
 |  |
