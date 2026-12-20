@@ -1,0 +1,21 @@
+class Solution {
+public:
+    long long subArrayRanges(vector<int>& nums) {
+        int n=nums.size();
+        long long sum=0;
+        for(int i=0;i<nums.size();i++)
+        {
+            int minele=nums[i];
+            int maxele=nums[i];
+            for(int j=i;j<n;j++)
+            {
+                minele=min(minele,nums[j]);
+                maxele=max(maxele,nums[j]);
+                sum+=maxele-minele;
+            }
+            
+        }
+        return sum;
+
+    }
+};
