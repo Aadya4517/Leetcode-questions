@@ -345,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0841-keys-and-rooms](https://github.com/Aadya4517/Leetcode-questions/tree/master/0841-keys-and-rooms) |
+| [1791-find-center-of-star-graph](https://github.com/Aadya4517/Leetcode-questions/tree/master/1791-find-center-of-star-graph) |
 | [3310-remove-methods-from-project](https://github.com/Aadya4517/Leetcode-questions/tree/master/3310-remove-methods-from-project) |
 ## Enumeration
 |  |
